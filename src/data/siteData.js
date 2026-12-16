@@ -23,6 +23,7 @@ import portrait from '../assets/orihime.jpg';
 import stamp from '../assets/love.png';
 import heartLetter from '../assets/heart_letter.png';
 import mewmew from '../assets/mewmew.gif';
+import eyesPhoto from '../assets/husnia-eyes.svg';
 
 /* ---------------------------------------------------------------------------
  * 1. The people
@@ -39,7 +40,7 @@ export const person = {
 
 export const sender = {
   name: 'Hamza',
-  signature: 'Your Future Husband, Hamza',
+  signature: 'Her Future Husband, Hamza',
 };
 
 /* ---------------------------------------------------------------------------
@@ -51,9 +52,9 @@ export const littleLetter = {
   date: '17 · 12 · 2026',
   greeting: `My dearest ${person.name} (${person.shortName}),`,
   paragraphs: [
-    `Happy ${person.age}th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.`,
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    `Happy ${person.age}th birthday to my Jaan, my princess, my everything, and my whole world.`,
+    'From being my customer to becoming my girlfriend and now my future wife, you are my lifeline, my heart, my love, my respect, my family, and the most precious part of my life.',
+    'May this year bring you the same warmth, peace, and joy that you give me every single day.',
   ],
   closing: 'Always in your corner,',
   signature: 'Hamza',
@@ -67,13 +68,13 @@ export const littleLetter = {
 export const bigLetter = {
   coverTo: `Dear ${person.name}`,
   coverTitle: 'Happy Birthday!',
-  coverSubtitle: 'A purr-fect message just for you... 💌',
+  coverSubtitle: 'My Jaan, my princess, my future wife... 💌',
   heading: 'To You!',
   paragraphs: [
     `Happy Birthday, ${person.name} ❤️`,
-    'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    'You began as someone special in my life, became my girlfriend, and now hold a place in my future deeper than I can ever explain. You are my Jaan, my princess, my everything, my self, my respect, my love, my heart, my family, and the most beautiful part of everything.',
+    'On your birthday, I promise to keep choosing you and to be your future husband — the man who will protect, cherish, and stand beside you in every chapter. I will honour your heart, celebrate your dreams, and love you with the steadiness and devotion you deserve.',
+    'Your eyes hold a whole world I never want to stop seeing. Today and in every tomorrow, I want to wake up beside you and call you not only my girlfriend, but my wife, my Jaan, my princess, my home, and my everything.',
   ],
   signature: sender.signature,
 };
@@ -83,14 +84,14 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  'Happy birthday to my Jaan, my princess, my everything, my love, my heart, my family, and my future wife.',
+  'One look from you can change my whole day, my whole mood, and the rhythm of my heartbeat.',
+  'Your eyes never hide the beauty of your soul. When I look at them, I see my present and every tomorrow I want.',
+  'Every notification from you feels like a reminder that my heart is exactly where it belongs — with you.',
+  'Our conversations carry words, but every word you send reaches me as love.',
+  'You are not just in my heart; you are my lifeline, my self, and the heartbeat that keeps my whole life alive.',
+  'What began with a simple hello became the love I want to build a lifetime around.',
+  'You are my customer, my girlfriend, my future wife, my Jaan, my princess, my everything, my respect, my love, my heart, and my family.',
 ];
 
 /* ---------------------------------------------------------------------------
@@ -111,11 +112,11 @@ export const home = {
 
 export const memories = [
   {
-    title: 'The first hello',
-    date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
-    image: person.photo,
-    imageAlt: person.photoAlt,
+    title: 'The eyes I love',
+    date: 'My favourite view',
+    caption: 'The eyes that hold my peace, my heart, and my future. The eyes that never lie.',
+    image: eyesPhoto,
+    imageAlt: 'A close-up portrait of Husnia\'s eyes',
     imageFit: 'cover',
   },
   {
@@ -167,28 +168,28 @@ export const memories = [
 export const timeline = [
   {
     date: 'Day one',
-    title: 'The first hello',
-    text: 'One message. No idea that it would become the start of something I would want to remember forever.',
+    title: 'When our story began',
+    text: 'One hello. No idea that it would become the beginning of the person I want beside me for every tomorrow.',
   },
   {
     date: 'Soon after',
-    title: 'The first real laugh',
-    text: 'The kind of laugh that makes you forget what you were worried about. I knew I wanted more of that sound.',
+    title: 'From customer to connection',
+    text: 'A simple conversation became a feeling I could not ignore, and then became the safest, happiest place in my heart.',
   },
   {
     date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    title: 'My girlfriend',
+    text: 'Your smile, your heart, and the life in your eyes turned “us” into the title I am proudest to carry.',
   },
   {
     date: 'A favourite chapter',
-    title: 'The first “I love you”',
-    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.',
+    title: 'My future wife',
+    text: 'Three little words became a lifetime promise: I choose you, today and in every tomorrow.',
   },
   {
     date: person.birthday,
     title: `Today — your ${person.age}th birthday`,
-    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
+    text: 'Celebrating you — my lifeline, my heart, my girlfriend, and the beautiful future I cannot wait to build beside you.',
     highlight: true,
   },
 ];
@@ -200,39 +201,39 @@ export const timeline = [
 export const reasons = [
   {
     front: 'Your smile',
-    back: 'It arrives before you even say a word — and somehow fixes the whole day.',
+    back: 'It reaches my heart before you even say a word and makes every difficult day feel lighter.',
   },
   {
     front: 'Your laugh',
-    back: 'Loud, ridiculous, contagious. My favourite sound in any room.',
+    back: 'Loud, beautiful, and completely yours — the sound I never want to live without.',
   },
   {
-    front: 'Your kindness',
-    back: 'You notice the little things people need before they even ask.',
+    front: 'Your eyes',
+    back: 'They hold honesty, softness, and a whole future I can see myself choosing every day.',
   },
   {
     front: 'Your strength',
-    back: 'You keep going, keep growing, keep becoming — and you make it look beautiful.',
+    back: 'You keep going, keep growing, and keep becoming — while never losing the gentleness that makes you you.',
   },
   {
     front: 'Your presence',
-    back: 'Everything feels calmer, softer, and a little more like home when you are around.',
+    back: 'Everything feels calmer, warmer, and more like home when you are around.',
   },
   {
     front: 'Your dreams',
-    back: 'The way you light up when you talk about them is proof that the future is lucky to have you.',
+    back: 'I want to stand beside you as you reach every one of them — as your partner, your husband, and your forever.',
   },
 ];
 
 export const wishes = [
-  'A year full of soft mornings, good coffee, and zero skipped desserts.',
-  'The courage to chase the things that make your eyes light up.',
-  'People who love you loudly, exactly as you are.',
-  'A hundred tiny moments that make you feel ridiculously lucky.',
-  'Every door you knock on opening into something better than you imagined.',
-  'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and someone always there to catch you.',
-  'A front-row seat to every dream you have been quietly working toward.',
+  'A year full of soft mornings, beautiful surprises, and a heart that always feels at peace.',
+  'The courage to chase every dream that makes your eyes shine.',
+  'People who love you loudly and always remind you how precious you are.',
+  'A lifetime of tiny moments that make you feel held, safe, and deeply loved.',
+  'Every door you knock on opening into something more beautiful than you imagined.',
+  'A future filled with us — your hand in mine and your dreams beside our home.',
+  'More laughter than you can handle, and me always beside you to catch you.',
+  'The wedding, the home, the family, and every forever moment you have ever quietly wished for.',
 ];
 
 /* ---------------------------------------------------------------------------
@@ -240,8 +241,8 @@ export const wishes = [
  * ------------------------------------------------------------------------ */
 
 export const scrapbook = {
-  title: 'Our Scrapbook',
+  title: 'Our Forever',
   intro:
-    'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes, and the stickers I could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers.',
+    'From one special customer to my girlfriend and now my future wife — this is our little archive of love, lifelines, dreams, and everything I want forever to hold.',
+  footer: 'Made with all my love, a little bit of code, and the future I am saving for us.',
 };
