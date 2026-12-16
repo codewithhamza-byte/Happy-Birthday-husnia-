@@ -40,7 +40,7 @@ export const person = {
 
 export const sender = {
   name: 'Hamza',
-  signature: 'Her Future Husband, Hamza',
+  signature: 'Your Husband, Hamza',
 };
 
 /* ---------------------------------------------------------------------------
@@ -53,7 +53,7 @@ export const littleLetter = {
   greeting: `My dearest ${person.name} (${person.shortName}),`,
   paragraphs: [
     `Happy ${person.age}th birthday to my Jaan, my princess, my everything, and my whole world.`,
-    'From being my customer to becoming my girlfriend and now my future wife, you are my lifeline, my heart, my love, my respect, my family, and the most precious part of my life.',
+    'From becoming my girlfriend to now being my future wife, you are my lifeline, my heart, my love, my respect, my family, and the most precious part of my life.',
     'May this year bring you the same warmth, peace, and joy that you give me every single day.',
     'Meri Jaan, har khushi aapki ho, har dua mein sirf aap ka naam ho, aur har kal mein hum saath hon.',
   ],
@@ -94,7 +94,7 @@ export const loveNotes = [
   'Our conversations carry words, but every word you send reaches me as love.',
   'You are not just in my heart; you are my lifeline, my self, and the heartbeat that keeps my whole life alive.',
   'What began with a simple hello became the love I want to build a lifetime around.',
-  'You are my customer, my girlfriend, my future wife, my Jaan, my princess, my everything, my respect, my love, my heart, and my family.',
+  'You are my girlfriend, my future wife, my Jaan, my princess, my everything, my respect, my love, my heart, and my family.',
 ];
 
 /* ---------------------------------------------------------------------------
@@ -176,7 +176,7 @@ export const timeline = [
   },
   {
     date: 'Soon after',
-    title: 'From customer to connection',
+    title: 'From connection to love',
     text: 'A simple conversation became a feeling I could not ignore, and then became the safest, happiest place in my heart.',
   },
   {
@@ -246,6 +246,6 @@ export const wishes = [
 export const scrapbook = {
   title: 'Our Forever',
   intro:
-    'From one special customer to my girlfriend and now my future wife, this is our little archive of love, lifelines, dreams, and everything I want forever to hold.',
+    'From my girlfriend to my future wife, this is our little archive of love, lifelines, dreams, and everything I want forever to hold.',
   footer: 'Made with all my love, a little bit of code, and the future I am saving for us.',
 };
