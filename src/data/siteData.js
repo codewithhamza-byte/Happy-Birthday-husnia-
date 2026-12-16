@@ -39,7 +39,7 @@ export const person = {
 
 export const sender = {
   name: 'Hamza',
-  signature: 'Your Future Husband, Hamza',
+  signature: 'Tumhara Hamza',
 };
 
 /* ---------------------------------------------------------------------------
@@ -48,14 +48,14 @@ export const sender = {
 
 export const littleLetter = {
   from: 'Hamza',
-  date: '17 · 12 · 2026',
-  greeting: `My dearest ${person.name} (${person.shortName}),`,
+  date: '17 · 12 · 2002',
+  greeting: `Meray piyare ${person.shortName},`,
   paragraphs: [
-    `Happy ${person.age}th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.`,
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    `Janam din mubarak! Dua hai ke tum hamesha yunhi muskurati raho aur har jagah roshni phailaati raho.`,
+    `Tum meri zindagi ka sab se khoobsurat aur qeemti hissa ho. Tumhare saath har aam sa din bhi ek pyari si yaad ban jata hai.`,
+    `Allah is saal tumhare dil ko sukoon, tumhari hansi ko shor, aur tumhari har khamosh dua ko qubool kare.`,
   ],
-  closing: 'Always in your corner,',
+  closing: 'Hamesha tumhare saath,',
   signature: 'Hamza',
   stamp,
 };
@@ -65,15 +65,15 @@ export const littleLetter = {
  * ------------------------------------------------------------------------ */
 
 export const bigLetter = {
-  coverTo: `Dear ${person.name}`,
-  coverTitle: 'Happy Birthday!',
-  coverSubtitle: 'A purr-fect message just for you... 💌',
-  heading: 'To You!',
+  coverTo: `Piyari ${person.name}`,
+  coverTitle: 'Janam Din Mubarak!',
+  coverSubtitle: 'Sirf tumhare liye ek pyara sa paighaam... 💌',
+  heading: 'Sirf Tumhare Liye!',
   paragraphs: [
-    `Happy Birthday, ${person.name} ❤️`,
-    'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    `Janam din mubarak ho, ${person.shortName} ❤️`,
+    'Jab se tum meri zindagi mein aayi ho, har cheez pehle se zyada khoobsurat lagti hai. Tumne mere dinon ko roshni di aur mere dil ko sukoon.',
+    'Aaj main bas itna kehna chahta hoon ke har khushi, har mushkil aur har kal mein tum mere saath raho. Main har haal mein tumhara saath doon ga, tumhein protect karoonga aur tumse woh mohabbat karoonga jis se tum kabhi akeli mehsoos na karo.',
+    'Aaj tum sirf ek saal nahi badhi, tum meri zindagi ki sab se pyari wajah ho. Janam din mubarak, meri jaan.',
   ],
   signature: sender.signature,
 };
@@ -83,14 +83,14 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  'Janam din mubarak ho, meri pyari Huzan',
+  'Tumhari ek photo mera poora din, mera mood aur mera dil badal deti hai.',
+  'Tumhari hansi screen ke paar bhi roshni ki tarah mehsoos hoti hai — garam, sach aur kabhi bhoolne wali nahi.',
+  'Tumhara har notification mere dil mein kehta hai: main hoon, aur tumse mohabbat karta hoon.',
+  'Hamare messages wires se guzarte hain, magar har lafz seedha mere dil tak pahunchta hai.',
+  'Tumse milne ke baad mera dil janta tha ke usay sirf tumhare saath rehna hai.',
+  'Tumne ek aam sa din bhi yaadgar bana diya. Tumhare saath har pal sukoon aur roshni se bhar jata hai.',
+  'Pehli baat cheet se tum meri zindagi ki woh pyari si wajah ban gayi jo har din ko khoobsurat karti hai.',
 ];
 
 /* ---------------------------------------------------------------------------
