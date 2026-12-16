@@ -29,17 +29,17 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: 'Husnia',
+  shortName: 'Huzan',
+  age: 24,
+  birthday: '17 December',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: 'A portrait of Husnia',
 };
 
 export const sender = {
-  name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  name: 'Hamza',
+  signature: 'Your Future Husband, Hamza',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,16 +47,16 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
-  greeting: `My dearest ${person.name},`,
+  from: 'Hamza',
+  date: '17 · 12 · 2026',
+  greeting: `My dearest ${person.name} (${person.shortName}),`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
+    `Happy ${person.age}th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.`,
     'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
     'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
   ],
   closing: 'Always in your corner,',
-  signature: 'Rajib',
+  signature: 'Hamza',
   stamp,
 };
 

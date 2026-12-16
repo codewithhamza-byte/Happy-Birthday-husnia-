@@ -144,7 +144,7 @@ const Home = () => {
                   </span>
                 </div>
               </button>
-              <div id="FromRexon" className='!px-4'>
+              <div id="FromHamza" className='!px-4'>
                 <Link to="/love-letter" aria-label={home.notesButton} className="flex items-center gap-2 md:text-[1rem] text-sm">
                   <EnvelopeIcon />
                   <span>
