@@ -59,22 +59,22 @@ const NAV_ITEMS = [
 
 const SECTIONS = {
   memories: {
-    kicker: '01 — The archive',
+    kicker: '01 - The archive',
     title: 'Memories worth keeping',
     subtitle: 'Pinned crooked on purpose, because perfect is boring.',
   },
   timeline: {
-    kicker: '02 — How we got here',
+    kicker: '02 - How we got here',
     title: 'A timeline of little miracles',
     subtitle: 'One line, a thousand tiny moments that led to today.',
   },
   reasons: {
-    kicker: '03 — The why',
+    kicker: '03 - The why',
     title: 'Reasons you are impossible to forget',
     subtitle: 'Tap a card. There is more love hiding on the other side.',
   },
   wishJar: {
-    kicker: '04 — Make a wish',
+    kicker: '04 - Make a wish',
     title: 'The birthday wish jar',
     subtitle: 'Draw a wish, close your eyes, and let the universe do the rest.',
     button: 'Draw a wish',
@@ -82,7 +82,7 @@ const SECTIONS = {
     ariaLabel: 'Draw a birthday wish',
   },
   stickers: {
-    kicker: '05 — The sticker wall',
+    kicker: '05 - The sticker wall',
     title: 'A few more things I saved for you',
     subtitle: 'Flowers, stars, butterflies, and two cats who clearly know what love is.',
   },
