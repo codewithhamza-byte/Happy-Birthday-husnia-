@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  siteData.js — the only file you need to edit to personalise this website.
+ *  siteData.js - the only file you need to edit to personalise this website.
  * ============================================================================
  *
  *  Change the names, date, photos, letters, memories and wishes below.
@@ -55,6 +55,7 @@ export const littleLetter = {
     `Happy ${person.age}th birthday to my Jaan, my princess, my everything, and my whole world.`,
     'From being my customer to becoming my girlfriend and now my future wife, you are my lifeline, my heart, my love, my respect, my family, and the most precious part of my life.',
     'May this year bring you the same warmth, peace, and joy that you give me every single day.',
+    'Meri Jaan, har khushi aapki ho, har dua mein sirf aap ka naam ho, aur har kal mein hum saath hon.',
   ],
   closing: 'Always in your corner,',
   signature: 'Hamza',
@@ -73,7 +74,8 @@ export const bigLetter = {
   paragraphs: [
     `Happy Birthday, ${person.name} ❤️`,
     'You began as someone special in my life, became my girlfriend, and now hold a place in my future deeper than I can ever explain. You are my Jaan, my princess, my everything, my self, my respect, my love, my heart, my family, and the most beautiful part of everything.',
-    'On your birthday, I promise to keep choosing you and to be your future husband — the man who will protect, cherish, and stand beside you in every chapter. I will honour your heart, celebrate your dreams, and love you with the steadiness and devotion you deserve.',
+    'On your birthday, I promise to keep choosing you and to be your future husband. The man who will protect, cherish, and stand beside you in every chapter. I will honour your heart, celebrate your dreams, and love you with the steadiness and devotion you deserve.',
+    'Meri zindagi ka sabse haseen ehsaas tum ho. Tum meri pasand nahi, meri dua aur mera hamesha hai.',
     'Your eyes hold a whole world I never want to stop seeing. Today and in every tomorrow, I want to wake up beside you and call you not only my girlfriend, but my wife, my Jaan, my princess, my home, and my everything.',
   ],
   signature: sender.signature,
@@ -87,7 +89,8 @@ export const loveNotes = [
   'Happy birthday to my Jaan, my princess, my everything, my love, my heart, my family, and my future wife.',
   'One look from you can change my whole day, my whole mood, and the rhythm of my heartbeat.',
   'Your eyes never hide the beauty of your soul. When I look at them, I see my present and every tomorrow I want.',
-  'Every notification from you feels like a reminder that my heart is exactly where it belongs — with you.',
+  'Every notification from you feels like a reminder that my heart is exactly where it belongs, with you.',
+  'Tum meri Jaan ho, meri dua ho, aur meri har khushi ka sabab ho.',
   'Our conversations carry words, but every word you send reaches me as love.',
   'You are not just in my heart; you are my lifeline, my self, and the heartbeat that keeps my whole life alive.',
   'What began with a simple hello became the love I want to build a lifetime around.',
@@ -114,7 +117,7 @@ export const memories = [
   {
     title: 'The eyes I love',
     date: 'My favourite view',
-    caption: 'The eyes that hold my peace, my heart, and my future. The eyes that never lie.',
+    caption: 'The eyes that hold meri rooh ki sukoon, my heart, and our future. The eyes that never lie.',
     image: eyesPhoto,
     imageAlt: 'A close-up portrait of Husnia\'s eyes',
     imageFit: 'cover',
@@ -184,12 +187,12 @@ export const timeline = [
   {
     date: 'A favourite chapter',
     title: 'My future wife',
-    text: 'Three little words became a lifetime promise: I choose you, today and in every tomorrow.',
+    text: '3 magical words became a lifetime promise: I choose you, today and in every tomorrow.',
   },
   {
     date: person.birthday,
-    title: `Today — your ${person.age}th birthday`,
-    text: 'Celebrating you — my lifeline, my heart, my girlfriend, and the beautiful future I cannot wait to build beside you.',
+    title: `Today - your ${person.age}th birthday`,
+    text: 'Celebrating you, my lifeline, my heart, my girlfriend, and meri future wife. The beautiful future I cannot wait to build beside you.',
     highlight: true,
   },
 ];
@@ -205,7 +208,7 @@ export const reasons = [
   },
   {
     front: 'Your laugh',
-    back: 'Loud, beautiful, and completely yours — the sound I never want to live without.',
+    back: 'Loud, beautiful, and completely yours. The sound I never want to live without.',
   },
   {
     front: 'Your eyes',
@@ -213,7 +216,7 @@ export const reasons = [
   },
   {
     front: 'Your strength',
-    back: 'You keep going, keep growing, and keep becoming — while never losing the gentleness that makes you you.',
+    back: 'You keep going, keep growing, and keep becoming, while never losing the gentleness that makes you you.',
   },
   {
     front: 'Your presence',
@@ -221,7 +224,7 @@ export const reasons = [
   },
   {
     front: 'Your dreams',
-    back: 'I want to stand beside you as you reach every one of them — as your partner, your husband, and your forever.',
+    back: 'I want to stand beside you as you reach every one of them, as your partner, your husband, and your forever.',
   },
 ];
 
@@ -231,7 +234,7 @@ export const wishes = [
   'People who love you loudly and always remind you how precious you are.',
   'A lifetime of tiny moments that make you feel held, safe, and deeply loved.',
   'Every door you knock on opening into something more beautiful than you imagined.',
-  'A future filled with us — your hand in mine and your dreams beside our home.',
+  'A future filled with us, your hand in mine and our dreams beside our home.',
   'More laughter than you can handle, and me always beside you to catch you.',
   'The wedding, the home, the family, and every forever moment you have ever quietly wished for.',
 ];
@@ -243,6 +246,6 @@ export const wishes = [
 export const scrapbook = {
   title: 'Our Forever',
   intro:
-    'From one special customer to my girlfriend and now my future wife — this is our little archive of love, lifelines, dreams, and everything I want forever to hold.',
+    'From one special customer to my girlfriend and now my future wife, this is our little archive of love, lifelines, dreams, and everything I want forever to hold.',
   footer: 'Made with all my love, a little bit of code, and the future I am saving for us.',
 };
